@@ -1,3 +1,10 @@
+## Roles
+*Sabien*: Project Manager, Client Liason
+*Sam*: Requirements Analyst, Quality Assurance
+*Shane*: Scribe,Architect, Technical Lead
+
+## Credentials
+
 ### Shane McDermott
 **Skills**: Unity, Unreal Engine 4, Game Design, Git, Public Speaking,
 Software Architecture
