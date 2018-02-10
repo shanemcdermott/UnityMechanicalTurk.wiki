@@ -1,6 +1,8 @@
 ## Roles
-*Sabien*: Project Manager, Client Liason
+*Sabien*: Project Manager, Client Liaison
+
 *Sam*: Requirements Analyst, Quality Assurance
+
 *Shane*: Scribe,Architect, Technical Lead
 
 ## Credentials
