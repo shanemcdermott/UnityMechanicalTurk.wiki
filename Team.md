@@ -1,13 +1,6 @@
-## Roles
-*Sabien*: Project Manager, Client Liaison
-
-*Sam*: Requirements Analyst, Quality Assurance
-
-*Shane*: Scribe,Architect, Technical Lead
-
-## Credentials
-
 ### Shane McDermott
+**Roles**: Scribe, Architect, Technical Lead
+
 **Skills**: Unity, Unreal Engine 4, Game Design, Git, Public Speaking,
 Software Architecture
 
@@ -21,6 +14,8 @@ Software Architecture
 Intelligence.
 
 ### Sam Groenjes
+**Roles**: Requirements Analyst, Quality Assurance
+
 **Skills**: Unity, Git
 
 **Experience**: 2 years with Unity, 1 internship in software development
@@ -28,6 +23,8 @@ Intelligence.
 **Interests**: Game Development
 
 ### Sabien Ambrose
+**Roles**: Project Manager, Client Liaison
+
 **Skills**: Unity, Github, Project Management
 
 **Experience**: 5 years with Unity, Currently a Software Engineer at Raytheon using Unity, 3 internships in software dev/engineering
