@@ -1,2 +1,2 @@
-* [Home](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki)
+* [Project Proposal](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Project-Proposal)
 * [Project Architecture](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Project-Architecture)
