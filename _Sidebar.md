@@ -3,3 +3,4 @@
     - [Project Plan](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Project-Plan)
     - [Project Architecture](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Project-Architecture)
     - [Team](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Team)
+* [References](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/References)
