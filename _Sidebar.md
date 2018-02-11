@@ -1,4 +1,6 @@
-* [Graph Based City Generation](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Graph-Based-Generation)
+* [Feature Comparison](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Feature-Comparison)
+* [City Generation](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/City-Generation)
+    - [Graph Based](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Graph-Based-Generation)
 * [About](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/About)
     - [Project Proposal](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Project-Proposal)
     - [Project Plan](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Project-Plan)
