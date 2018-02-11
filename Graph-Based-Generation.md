@@ -1,2 +1,2 @@
 Our graph-based generation approach adds increasing levels of detail to the map using the following pattern:
-![Level of Detail UML](https://github.com/shanemcdermott/UnityMechanicalTurk/blob/master/UML/LODGeneration/Graph%20PCG.png)
+[[/images/UML/LODGeneration/Graph PCG.png|LOD Generation Cycle]]
