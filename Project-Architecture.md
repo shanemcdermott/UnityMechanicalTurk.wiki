@@ -4,5 +4,5 @@ Our project is a plugin for Unity and is composed of two primary parts:
 
 ## Logical Decomposition
 
-Here is a high level view of our system's decomposition:
-[[/images/UML/Decompositions/Composite/Composite.png|System Decomposition]]
+Here is a high level view of our feedback system's decomposition:
+[[/images/UML/Decompositions/MTurk/MTurk.png|System Decomposition]]

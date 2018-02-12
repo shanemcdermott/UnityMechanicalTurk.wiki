@@ -1,6 +1,7 @@
 @startuml Composite
 'Autoinclude
-start
+
+partition System {
 
 repeat
 
@@ -16,5 +17,5 @@ endif
 :save record and seed;
 repeat while (needs more iterations?)
 
-stop
+}
 @enduml

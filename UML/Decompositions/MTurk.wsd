@@ -1,0 +1,18 @@
+@startuml MTurk
+'Autoinclude
+start
+
+repeat
+
+    !include Composite.wsd
+
+partition MTurk {
+    :Submit Videos;
+    :Process Feedback;
+}
+
+repeat while (needs improvements?)
+
+
+stop
+@enduml
