@@ -5,4 +5,4 @@ Our project is a plugin for Unity and is composed of two primary parts:
 ## Logical Decomposition
 
 Here is a high level view of our system's decomposition:
-[[/images/UML/Decomposition/Composite.png|System Decomposition]]
+[[/images/UML/Decompositions/Composite/Composite.png|System Decomposition]]
