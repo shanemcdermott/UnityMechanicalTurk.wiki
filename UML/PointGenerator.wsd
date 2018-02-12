@@ -1,0 +1,12 @@
+@startuml Point Generator
+'AutoInclude
+abstract class PointGenerator {
+    ~Rect bounds
+    +List<Vector2> samplePoints
+    
+    #void SetBounds(float width, float height)
+    #{abstract} void Init()
+    #{abstract} void Init(Vector2[] sourcePoints)
+    #{abstract} void Generate(out List<Vector2> outResults)
+}
+@enduml

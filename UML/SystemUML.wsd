@@ -1,0 +1,23 @@
+@startuml systemOverview
+'Autoinclude
+title System Overview
+class Camera {
+    transform : Transform
+}
+
+class ViewSequence {
+    +targets : Transform[]
+    +duration : float[]
+}
+
+class FeatureView {
+    +camera : Camera
+    +viewSequence : ViewSequence
+
+}
+class SystemController {
+    +featureA : FeatureView
+    +featureB : FeatureView
+}
+
+@enduml

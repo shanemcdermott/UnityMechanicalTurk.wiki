@@ -1,0 +1,23 @@
+@startuml LOD2
+
+partition LOD_2 {
+
+:Mark Face Edges as Side Roads;
+:Assign Large City Lots to Faces;
+
+while(Lot Needs More Space?)
+    :Merge adjacent faces;
+endwhile
+
+:Assign Medium City Lots to Faces;
+while(Lot Needs More Space?)
+    :Merge adjacent faces;
+endwhile
+
+if(has empy faces?) then (yes)
+    :Assign Small City Lots to remaining Faces;
+else(no)
+endif
+
+}
+@enduml

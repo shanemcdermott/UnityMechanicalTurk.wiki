@@ -1,0 +1,43 @@
+@startuml LODGeneration
+'Autoinclude
+
+start
+
+while ( LOD < Max LOD )
+
+:Get Previous LOD's Graph;
+
+:Get First Face in Graph (As Polygon) ;
+
+while (Face needs details?)
+
+    partition FillPolygon {
+        :GeneratePoints;
+        :BuildGraph;
+    }
+
+    :switch (LOD) ;
+
+    if( 0 )
+        !include LOD_0.wsd
+    elseif( 1 )
+        !include LOD_1.wsd
+    elseif( 2 )
+        !include LOD_2.wsd
+    elseif( 3 )
+        !include LOD_3.wsd
+    endif
+
+
+
+    :Get Next Face in Graph (As Polygon) ;
+
+endwhile (no)
+
+:Increase LOD;
+
+endwhile (no)
+
+stop
+
+@enduml

@@ -1,0 +1,21 @@
+@startuml Graph PCG
+'Autoinclude
+title Level of Detail Generation Process
+[*] --> FillPoly : Level Max
+state FillPoly {
+    [*] --> GeneratePoints
+    GeneratePoints --> BuildGraph
+}
+FillPoly --> AddDetails : Suceeded
+state AddDetails {
+    [*] --> EdgesToRoads
+    EdgesToRoads --> FacesToDetails : Succeeded
+}
+NextLevel : Level -= 1
+FillPoly --> [*] : Aborted
+AddDetails --> NextLevel : Succeeded
+NextLevel --> [*] : Level = 0
+NextLevel --> FillPoly : Level > 0
+AddDetails --> [*] : Aborted
+
+@enduml

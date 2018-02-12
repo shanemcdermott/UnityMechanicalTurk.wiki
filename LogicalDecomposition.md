@@ -1,1 +1,1 @@
-[[/images/UML/Decomposition/Composite.png|System Decomposition]]
+[[/images/UML/Decompositions/Composite/Composite.png|System Decomposition]]

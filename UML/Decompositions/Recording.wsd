@@ -1,0 +1,17 @@
+@startuml Recording
+'Autoinclude
+
+
+partition Recording {
+
+while (hasTarget?)
+
+    :focus camera A on target A;
+    :focus camera B on target B;
+    :record for sequence duration;
+    :get next target in sequence;
+endwhile (no)
+
+}
+
+@enduml

@@ -1,0 +1,8 @@
+@startuml LOD3
+
+partition LOD_3 {
+:Mark edge connected to Road as Driveway;
+:Add Building to Face;
+:Add Remaining Meshes to Face;
+}
+@enduml

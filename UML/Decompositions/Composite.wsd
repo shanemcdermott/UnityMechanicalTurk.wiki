@@ -1,0 +1,20 @@
+@startuml Composite
+'Autoinclude
+start
+
+repeat
+
+if(wants generation?) then (yes)
+    partition Generation {
+        !include Generation.wsd
+    }
+else (no)
+endif
+
+!include Recording.wsd
+
+:save record and seed;
+repeat while (needs more iterations?)
+
+stop
+@enduml

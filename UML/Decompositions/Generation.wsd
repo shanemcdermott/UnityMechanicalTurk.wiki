@@ -1,0 +1,19 @@
+@startuml Generation
+'Autoinclude
+:seed generators;
+
+while (more features to create?)
+
+    if (view needs terrain?) then (yes)
+        :generate terrain;
+    else (no)
+    endif
+
+    if (view needs city?) then (yes)
+        :generate city;
+    else (no)
+    endif
+
+endwhile (no)
+
+@enduml

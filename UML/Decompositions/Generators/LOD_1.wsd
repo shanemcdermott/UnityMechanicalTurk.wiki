@@ -1,0 +1,9 @@
+@startuml LOD1
+
+partition LOD_1 {
+
+:Mark Face Edges as Minor Roads;
+:Assign City Blocks to Faces;
+
+}
+@enduml
