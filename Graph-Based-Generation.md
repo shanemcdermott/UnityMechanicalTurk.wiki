@@ -1,3 +1,2 @@
 This utilizes a Level of Detail (LOD) approach to start by generating broad details about the city, which are used to add increasing levels of detail recursively until the entire city has been generated. 
-Our graph-based generation approach adds increasing levels of detail to the map using the following pattern:
 [[/images/UML/Decompositions/Generators/LODGeneration/LODGeneration.png|LOD Generation Decomposition]]
