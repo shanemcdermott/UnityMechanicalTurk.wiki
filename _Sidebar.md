@@ -4,6 +4,6 @@
 * [About](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/About)
     - [Project Proposal](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Project-Proposal)
     - [Project Plan](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Project-Plan)
-    - [Project Architecture](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/LogicalDecomposition)
+    - [Logical Decomposition](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/LogicalDecomposition)
     - [Team](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Team)
 * [References](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/References)
