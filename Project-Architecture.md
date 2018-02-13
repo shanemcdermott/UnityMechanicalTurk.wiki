@@ -1,4 +1,4 @@
-[Logical Decomposition](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/LogicalDecomposition)
+[Logical Decomposition](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Logical-Decomposition)
 
 [System Flowchart](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/SystemFlowchart)
 
