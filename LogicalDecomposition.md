@@ -1,1 +1,30 @@
-[[/images/UML/Decompositions/Composite/Composite.png|System Decomposition]]
+## Logical Decomposition
+
+Our project has two primary components: the generation component and the recording component.
+
+### Generation Component
+
+The generation component has the following child components:
+* Random Number Generator
+ > The random number generator is shared with all of the algorithms to ensure consistent, reproducible results.
+* Terrain
+ > The terrain object which the cities will be placed on. This can either be created beforehand using Unity's tools or at runtime using a Terrain Generation Algorithm.
+* Terrain Generation Algorithm
+ > The algorithm responsible for generating terrain. 
+* GameObject Options
+ > The set of objects that can be placed during the generation process. This includes roads, buildings, vehicles, trees, and other objects.
+* City Generation Algorithm
+ > The algorithm responsible for procedurally generating the cityscape. This is what will determine which GameObjects are spawned where as well as the city's road layouts.
+
+
+### Recording Component
+ 
+ The recording component has the following child components:
+ * Camera A
+ * Target Sequence A
+ * Camera B
+ * Target Sequence B
+
+ Each target sequence is identical in the number of targets (focal points).
+ The duration for each sequence is also shared.
+
