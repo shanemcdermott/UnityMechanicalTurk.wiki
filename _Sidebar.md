@@ -1,5 +1,5 @@
 * [Feature Comparison](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Feature-Comparison)
-* [City Generation](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/City-Generation)
+* [City Generation Algorithms](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/City-Generation)
     - [Graph Based](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Graph-Based-Generation)
 * [Project Architecture](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Project-Architecture)
     - [Logical Decomposition](https://github.com/shanemcdermott/UnityMechanicalTurk/wiki/Logical-Decomposition)
