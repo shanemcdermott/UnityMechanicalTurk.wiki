@@ -21,10 +21,10 @@ The generation component has the following child components:
 ### Recording Component
  
  The recording component has the following child components:
- * Camera A
- * Target Sequence A
- * Camera B
- * Target Sequence B
+ * Camera 1
+ * Target Sequence 1
+ * Camera 1
+ * Target Sequence 1
 
  Each target sequence is identical in the number of targets (focal points).
  The duration for each sequence is also shared.
