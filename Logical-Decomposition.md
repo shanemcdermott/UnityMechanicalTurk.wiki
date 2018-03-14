@@ -4,9 +4,9 @@
 
 Our project has two primary components: the generation component and the recording component.
 
-### Generation Component
+### Generation Controller
 
-The generation component has the following child components:
+The generation controller has the following child components:
 * Random Number Generator Seed
  > Unity's random number generator is seeded before activating the other generation algorithms to ensure consistent, reproducible results.
 * Terrain
