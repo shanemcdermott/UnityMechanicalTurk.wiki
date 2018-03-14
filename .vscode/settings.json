@@ -1,0 +1,6 @@
+{
+    "plantuml.includes":[
+        "styles/blue"
+
+    ]
+}

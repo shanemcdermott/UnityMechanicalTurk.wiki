@@ -1,0 +1,10 @@
+@startuml BiomeGen-Decomp
+'Autoinclude
+Biome : color
+Biome : requirements
+
+BiomeMap <--* Biome
+
+NoiseMap <--o BiomeGenerator :input
+BiomeGenerator o--> BiomeMap :makes
+@enduml

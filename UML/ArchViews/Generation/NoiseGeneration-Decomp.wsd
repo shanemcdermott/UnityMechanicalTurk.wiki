@@ -1,0 +1,4 @@
+@startuml NoiseGenerator
+'Autoinclude
+NoiseGenerator o..> NoiseMap : makes
+@enduml

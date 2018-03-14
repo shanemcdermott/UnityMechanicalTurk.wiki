@@ -1,5 +1,7 @@
 ## Logical Decomposition
 
+[[/images/UML/Decompositions/Composite/Composite.png|System Decomposition]]
+
 Our project has two primary components: the generation component and the recording component.
 
 ### Generation Component

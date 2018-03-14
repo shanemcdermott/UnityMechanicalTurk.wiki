@@ -1,0 +1,29 @@
+@startuml GenerationController-Decomp
+'autoinclude
+object NoiseMap
+object NoiseGenerator
+object Biome
+object BiomeMap
+object BiomeGenerator
+object Terrain
+object TerrainData
+object TerrainGenerator
+object BuildingPlacementAlgorithm
+object RoadPlacementAlgorithm
+object CityGenerator
+object City
+object Buildings
+object Roads
+!include Generation/NoiseGeneration-Decomp.wsd
+!include Generation/Terrain/TerrainGeneration-Decomp.wsd
+!include Generation/Terrain/BiomeGeneration-Decomp.wsd
+!include Generation/CityGeneration-Decomp.wsd
+
+object GenerationController
+GenerationController o--> NoiseGenerator #Green : instructs
+GenerationController o--> TerrainGenerator #Green :instructs
+GenerationController o--> BiomeGenerator #Green :instructs
+GenerationController o--> CityGenerator #Green :instructs
+
+!include Generation/City-Decomp.wsd
+@enduml

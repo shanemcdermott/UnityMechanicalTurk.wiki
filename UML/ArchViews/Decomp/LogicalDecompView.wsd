@@ -1,0 +1,28 @@
+@startuml logical-Decomp
+'Autoinclude
+left to right direction
+title Logical Decomposition
+
+object "Screen Capture Software" as OBS
+object "Simulation/Game" as Game
+object Unity
+object Plugin
+object "Mechanical Turk" as Mturk
+object "Feature Comparison" as FC
+object "Procedural Generation Algorithms" as PCG
+object "Comparison Video" as Video
+
+FC - PCG
+Plugin o-- FC
+Plugin o-- PCG
+
+Video <--o FC :makes content
+OBS o--> Plugin :uses <
+OBS o--> Video :records >
+Mturk o-> Video :uses >
+Mturk o--> PCG :reviews >
+
+Unity o--> Game :makes >
+Unity <-* Plugin :uses >
+
+@enduml

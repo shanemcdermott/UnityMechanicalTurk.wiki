@@ -1,0 +1,7 @@
+@startuml name
+'Autoinclude
+package "Recording Component" {
+    [Camera 1]-->[Target Sequence 1] : follows
+    [Camera 2]-->[Target Sequence 2] : follows
+}
+@enduml

@@ -1,0 +1,10 @@
+@startuml name
+'autoinclude
+Terrain *-- TerrainData
+
+NoiseMap <--o TerrainGenerator :input
+BiomeMap <--o TerrainGenerator :input
+
+TerrainGenerator o-->TerrainData : makes
+
+@enduml

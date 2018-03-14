@@ -1,0 +1,5 @@
+@startuml City-Decomp
+'Autoinclude
+City *--> Roads
+City *--> Buildings
+@enduml

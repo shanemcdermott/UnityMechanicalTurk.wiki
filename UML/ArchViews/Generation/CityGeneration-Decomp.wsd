@@ -1,0 +1,16 @@
+@startuml city-generation-decomp
+'Autoinclude
+!include City-Decomp.wsd
+
+NoiseMap <--o BuildingPlacementAlgorithm : input
+NoiseMap <--o RoadPlacementAlgorithm : input
+NoiseMap <--o CityGenerator : input
+
+CityGenerator o--> BuildingPlacementAlgorithm #Green :instructs
+CityGenerator o--> RoadPlacementAlgorithm #Green :instructs
+BuildingPlacementAlgorithm - RoadPlacementAlgorithm
+
+BuildingPlacementAlgorithm o--> Buildings : makes
+RoadPlacementAlgorithm o--> Roads : makes
+CityGenerator o--> City :makes
+@enduml
