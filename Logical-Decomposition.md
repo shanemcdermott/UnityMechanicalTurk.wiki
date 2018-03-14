@@ -1,6 +1,7 @@
 ## Logical Decomposition
 
 [[/images/UML/Decompositions/Composite/Composite.png|System Decomposition]]
+[[/images/UML/Archviews/Framework.png|Framework]]
 
 Our project has two primary subsystems: the generation component and the recording component.
 
