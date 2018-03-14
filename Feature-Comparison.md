@@ -1,1 +1,1 @@
-Placeholder- will add details as they arrive.
+[[/images/UML/Decompositions/Composite/Composite.png|System Decomposition]]
