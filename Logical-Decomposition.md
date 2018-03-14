@@ -2,7 +2,7 @@
 
 [[/images/UML/Decompositions/Composite/Composite.png|System Decomposition]]
 
-Packages
+### Packages ###
 [[/images/UML/ArchViews/Framework.png|Framework]]
 
 Our project has two primary subsystems: the generation component and the recording component.
