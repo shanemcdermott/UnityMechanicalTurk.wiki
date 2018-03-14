@@ -4,11 +4,11 @@
 
 Our project has two primary components: the generation component and the recording component.
 
-### Generation Component
+### Generation Controller
 
-The generation component has the following child components:
-* Random Number Generator
- > The random number generator is shared with all of the algorithms to ensure consistent, reproducible results.
+The generation controller has the following child components:
+* Random Number Generator Seed
+ > Unity's random number generator is seeded before activating the other generation algorithms to ensure consistent, reproducible results.
 * Terrain
  > The terrain object which the cities will be placed on. This can either be created beforehand using Unity's tools or at runtime using a Terrain Generation Algorithm.
 * Terrain Generation Algorithm
@@ -21,10 +21,10 @@ The generation component has the following child components:
 ### Recording Component
  
  The recording component has the following child components:
- * Camera A
- * Target Sequence A
- * Camera B
- * Target Sequence B
+ * Camera 1
+ * Target Sequence 1
+ * Camera 1
+ * Target Sequence 1
 
  Each target sequence is identical in the number of targets (focal points).
  The duration for each sequence is also shared.
