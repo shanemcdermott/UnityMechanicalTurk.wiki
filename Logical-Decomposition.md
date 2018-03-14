@@ -15,7 +15,7 @@ The generation controller has the following child components:
  > The algorithm responsible for generating terrain. 
 * City Generation Algorithm
  > The algorithm responsible for procedurally generating the cityscape. This is what will determine which GameObjects are spawned where as well as the city's road layouts.
-
+[[/images/UML/Decompositions/GenerationControllerComp.png]]
 [[/images/UML/Decompositions/Generators/GenerationController-Decomp.png|Generation Controller Decomposition]]
 
 ### Recording Component
