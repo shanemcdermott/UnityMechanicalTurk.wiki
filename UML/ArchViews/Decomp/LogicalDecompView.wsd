@@ -1,7 +1,6 @@
 @startuml logical-Decomp
 'Autoinclude
 left to right direction
-title Logical Decomposition
 
 object "Screen Capture Software" as OBS
 object "Simulation/Game" as Game
