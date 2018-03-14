@@ -7,8 +7,8 @@ Our project has two primary components: the generation component and the recordi
 ### Generation Component
 
 The generation component has the following child components:
-* Random Number Generator
- > The random number generator is shared with all of the algorithms to ensure consistent, reproducible results.
+* Random Number Generator Seed
+ > Unity's random number generator is seeded before activating the other generation algorithms to ensure consistent, reproducible results.
 * Terrain
  > The terrain object which the cities will be placed on. This can either be created beforehand using Unity's tools or at runtime using a Terrain Generation Algorithm.
 * Terrain Generation Algorithm
