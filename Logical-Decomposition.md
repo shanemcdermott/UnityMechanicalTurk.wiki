@@ -29,5 +29,5 @@ The generation component has the following child components:
  Each target sequence is identical in the number of targets (focal points).
  The duration for each sequence is also shared.
 
- [/images/UML/Decompositions/Recording.png|Recording Decomposition]]
+ [[/images/UML/Decompositions/Recording.png|Recording Decomposition]]
 
