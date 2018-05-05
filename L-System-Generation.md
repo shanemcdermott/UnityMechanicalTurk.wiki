@@ -14,4 +14,4 @@ Defining Symbols:
   * [     - Push the rotation and position information onto a stack
   * ]     - Pop the last entered rotation and position information and translate back to that state
   * !     - A random symbol included to mix up the self-similarity of the system ( '-' 10%, '+'10%, do nothing 80%)
-  
+
