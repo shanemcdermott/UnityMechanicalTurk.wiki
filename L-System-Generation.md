@@ -1,8 +1,13 @@
 This City Generation Algorithm uses Lindenmayer systems to create the road network. The system's defined grammar rewrites the axiom a variable number of times. The system translates those strings into a road network. This is done by defining the behavior of each symbol. My final L-System can be described as such: 
+
 Axiom: FX
+
 Angle: 90 deg
+
 Rules: 
+
   X -> X+Y!F+
+
   Y -> -F!X-Y
 
 Defining Symbols: 
