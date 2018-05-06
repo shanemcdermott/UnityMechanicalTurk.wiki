@@ -1,0 +1,22 @@
+@startuml folder-Diagram
+'Autoinclude
+package Unity {
+    folder Engine
+    folder Editor 
+}
+
+package Framework {
+    folder Generation
+    folder Collections
+    folder Util
+}
+
+package Algorithms {
+    folder City
+    folder Util
+    folder Noise
+}
+
+package CameraControls {
+}
+@enduml

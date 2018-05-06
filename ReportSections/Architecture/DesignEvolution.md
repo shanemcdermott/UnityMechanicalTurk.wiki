@@ -1,0 +1,5 @@
+### Design Evolution
+
+Our plugin's design leaves several possibilities open. Additional noise generation algorithms such as diamond-square or midpoint displacement would be trivial to implement. Writing them as an extension of `NoiseGenerator` would add them to the suite of noise options with minimal effort. `NoiseMap` has array accessors overloaded to make this integration trivial.
+
+A more advanced extenstion would be the addition of artificial intelligence algorithms. Search algorithms such as A* would take little effort to integrate as our algorithm outputs can be interpreted as either arrays of floats or, in the case of our city generation algorithms, as Graphs. Shane was in the process of implementing a Utility based AI subsystem to showcase these possibilities. This is high on the list of features he would like to finish implementing.
